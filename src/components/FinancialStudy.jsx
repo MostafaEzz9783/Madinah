@@ -6,7 +6,6 @@ import { alMadinahModels } from "@/data/alMadinahModels";
 import { MARKET_VALIDATION_URL } from "@/data/projectData";
 import FinancialDistribution from "@/components/FinancialDistribution";
 import KPICards from "@/components/KPICards";
-import OpportunitiesChallenges from "@/components/OpportunitiesChallenges";
 import ScenarioContext from "@/components/ScenarioContext";
 
 let hasAnimatedFinancialStudyOnce = false;
@@ -479,20 +478,6 @@ const FinancialStudy = forwardRef(function FinancialStudy({ t }, forwardedRef) {
           </div>
         </div>
 
-        <OpportunitiesChallenges
-          selectedModel={selectedVariant}
-          modelLabel={modelLabel}
-          t={t}
-        />
-
-        <ScenarioSensitivity
-          selectedModel={selectedVariant}
-          activeScenario={scenario}
-          activeOccupancy={occupancy}
-          formatSAR={formatSAR}
-          t={t}
-        />
-
         <div className="grid grid-cols-1 lg:grid-cols-5 gap-6 mb-6">
           <div className="lg:col-span-3 space-y-4">
             <KPICards
@@ -521,6 +506,14 @@ const FinancialStudy = forwardRef(function FinancialStudy({ t }, forwardedRef) {
             />
           </div>
         </div>
+
+        <ScenarioSensitivity
+          selectedModel={selectedVariant}
+          activeScenario={scenario}
+          activeOccupancy={occupancy}
+          formatSAR={formatSAR}
+          t={t}
+        />
       </div>
 
       {isFullscreen && (

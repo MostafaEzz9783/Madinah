@@ -24,34 +24,6 @@ export const alMadinahModels = {
       en:
         "The LTR model evaluates 6 studio units only, testing annual revenue and monthly revenue per unit at 60%, 70%, 80%, and 90% occupancy across Worst Case, Base Case, and Best Case scenarios.",
     },
-    opportunitiesChallenges: {
-      opportunities: {
-        ar: [
-          "دخل أكثر استقرارا مع عقود طويلة الأجل",
-          "مخاطر تشغيلية أقل مقارنة بالإيجار اليومي",
-          "مناسب لمحفظة صغيرة مكونة من 6 وحدات استوديو",
-          "وضوح أعلى في توقعات التدفق النقدي السنوي",
-        ],
-        en: [
-          "More stable income through long-term leases",
-          "Lower operating volatility than daily rental operations",
-          "Well suited to a focused 6-studio inventory",
-          "Clearer annual cash-flow visibility",
-        ],
-      },
-      challenges: {
-        ar: [
-          "سقف الإيراد أقل من نموذج الإيجار قصير الأجل",
-          "الحساسية للإشغال تبقى مؤثرة في محفظة صغيرة",
-          "يتطلب تسعيرا دقيقا للحفاظ على مستويات إشغال مرتفعة",
-        ],
-        en: [
-          "Lower revenue ceiling than the STR model",
-          "Occupancy sensitivity remains material in a small portfolio",
-          "Requires disciplined pricing to sustain higher occupancy",
-        ],
-      },
-    },
     pricing: [
       {
         label: studioLabel,
@@ -97,34 +69,6 @@ export const alMadinahModels = {
         "يعرض نموذج الإيجار قصير الأجل أداء 6 وحدات استوديو فقط، مع اختبار الإيرادات السنوية وإيراد الوحدة الشهري عند مستويات إشغال 60% و70% و80% و90% اعتمادا على متوسط الإيراد اليومي لكل وحدة.",
       en:
         "The STR model evaluates 6 studio units only, testing annual revenue and monthly revenue per unit at 60%, 70%, 80%, and 90% occupancy using daily revenue per studio unit.",
-    },
-    opportunitiesChallenges: {
-      opportunities: {
-        ar: [
-          "إمكانات إيراد سنوي أعلى من نموذج الإيجار طويل الأجل",
-          "مرونة في التسعير حسب الطلب والمواسم",
-          "وضوح في حساسية الإيراد اليومية لكل وحدة",
-          "قابلية تحسين الإيراد عند مستويات إشغال قوية",
-        ],
-        en: [
-          "Higher annual revenue potential than the LTR model",
-          "Flexible pricing based on demand and seasonality",
-          "Clear daily-rate sensitivity by unit",
-          "Stronger upside at high occupancy levels",
-        ],
-      },
-      challenges: {
-        ar: [
-          "تذبذب أعلى في الإشغال مقارنة بالعقود طويلة الأجل",
-          "يتطلب إدارة تشغيلية وتسعيرية أكثر نشاطا",
-          "الإيراد يعتمد بدرجة أكبر على تحقيق مستويات إشغال مستمرة",
-        ],
-        en: [
-          "Higher occupancy volatility than long-term leases",
-          "Requires more active operating and pricing management",
-          "Revenue depends more heavily on sustained occupancy performance",
-        ],
-      },
     },
     pricing: [
       {
