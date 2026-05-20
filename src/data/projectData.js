@@ -3,7 +3,7 @@ import { UNIT_COUNT } from "@/data/alMadinahModels";
 export const MARKET_VALIDATION_URL = "#";
 
 export const projectData = {
-  mapUrl: "https://www.google.com/maps/search/Al+Madinah+Saudi+Arabia",
+  mapUrl: "https://maps.app.goo.gl/UJ6J8vVXxcAWxVYW8?g_st=iw",
   totalUnits: UNIT_COUNT,
   unitType: {
     ar: "استوديو فقط",
