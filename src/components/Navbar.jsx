@@ -27,14 +27,11 @@ export default function Navbar({ t, onToggleLanguage }) {
           </a>
         </div>
 
-        <div className="text-right">
-          <p className="text-sm font-black leading-none" style={{ color: "#0f172a" }}>
-            {t.nav.brandName}
-          </p>
-          <p className="text-[11px] font-semibold mt-1" style={{ color: "#60a5fa" }}>
-            Executive Financial Feasibility
-          </p>
-        </div>
+        <img
+          src="/Logo.png"
+          alt={t.nav.brandAlt}
+          className="h-14 w-auto object-contain"
+        />
       </div>
     </header>
   );
